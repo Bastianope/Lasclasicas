@@ -7,7 +7,7 @@ import { provinciaCanonica, slugProvincia } from "@/lib/ubicacion";
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "Agenda de autos clásicos 2026–2027: encuentros, exposiciones y subastas en Argentina",
+  title: "Encuentros de autos clásicos: agenda 2026–2027 de exposiciones y subastas en Argentina",
   description:
     "Encuentros, exposiciones, rallies y subastas de autos clásicos y antiguos en toda Argentina: fechas, lugares y detalles, provincia por provincia. Publicá tu evento gratis.",
   alternates: { canonical: "/eventos" },
