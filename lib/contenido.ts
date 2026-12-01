@@ -56,6 +56,7 @@ export const GUIAS: Articulo[] = [
   {
     slug: "ford-falcon",
     titulo: "Ford Falcon",
+    tituloSeo: "Ford Falcon argentino (1962–1991): modelos, versiones y guía de compra",
     kicker: "Guía de modelo · 1962–1991",
     resumen:
       "Fabricado durante casi treinta años en General Pacheco, el Falcon fue auto de familia, taxi, rural, pick-up y leyenda del Turismo Carretera.",
@@ -126,6 +127,7 @@ export const GUIAS: Articulo[] = [
   {
     slug: "ika-torino",
     titulo: "IKA Torino",
+    tituloSeo: "IKA Torino (1966–1982): 380W, TS, ZX, la Misión Argentina y guía de compra",
     kicker: "Guía de modelo · 1966–1982",
     resumen:
       "Nacido en Córdoba sobre la base del Rambler American y retocado por Pininfarina, el Torino es el gran deportivo nacional: el auto de la «Misión Argentina» de Fangio en Nürburgring.",
@@ -2264,7 +2266,7 @@ export const LUGARES: Articulo[] = [
     kicker: "Lugares míticos · San Luis",
     resumen:
       "Un circuito que daba la vuelta completa a un lago entre las sierras de San Luis. Recibió al mundial de GT y a las grandes categorías argentinas y, aunque hoy está desarmado, los clásicos siguen largando desde sus boxes.",
-    tituloSeo: "Circuito de Potrero de los Funes: historia, km y trazado",
+    tituloSeo: "Circuito de Potrero de los Funes: 6,27 km alrededor del lago, historia y trazado",
     descripcionSeo:
       "El circuito de Potrero de los Funes (San Luis) medía 6,27 km alrededor del lago. Su historia: FIA GT, TC2000, Turismo Carretera, el desarme de 2024 y el Rally de la Montaña.",
     cifras: [

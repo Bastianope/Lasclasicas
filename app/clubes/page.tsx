@@ -6,7 +6,7 @@ import { siglasClub } from "@/lib/sitio";
 export const revalidate = 0;
 
 export const metadata: Metadata = {
-  title: "Clubes de autos clásicos",
+  title: "Clubes de autos clásicos en Argentina: encuentros, actividades y contacto",
   description: "Clubes de autos clásicos y youngtimers de Argentina: actividades, eventos y contacto.",
 };
 
