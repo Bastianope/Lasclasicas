@@ -20,9 +20,34 @@ export function nombreVisible(nombre?: string | null): string | null {
   return n;
 }
 
-// Enlace wa.me a partir de un número cargado a mano (se conservan solo los dígitos).
+// Pasa un celular argentino cargado "como se escribe acá" al formato internacional
+// que pide WhatsApp: 549 + código de área sin 0 + número sin 15.
+// Ej: "11 5314-9093", "011 15 5314-9093", "+54 11 5314 9093" → "5491153149093".
+// Si no se reconoce el formato, se devuelven los dígitos tal cual.
+export function normalizarWhatsApp(telefono: string | null | undefined): string {
+  let d = (telefono ?? "").replace(/\D/g, "");
+  if (!d) return "";
+  if (d.startsWith("00")) d = d.slice(2); // 0054...
+  if (d.startsWith("549") && d.length === 13) return d;
+  if (d.startsWith("54") && d.length === 12) return "549" + d.slice(2);
+  if (d.startsWith("54") && d.length === 14) d = d.slice(2); // 54 + área + 15 + número
+  if (d.startsWith("0")) d = d.slice(1);
+  // Área (2 a 4 dígitos) + "15" + número: se quita el 15
+  if (d.length === 12) {
+    for (const area of [2, 3, 4]) {
+      if (d.slice(area, area + 2) === "15") {
+        d = d.slice(0, area) + d.slice(area + 2);
+        break;
+      }
+    }
+  }
+  if (d.length === 10) return "549" + d;
+  return d;
+}
+
+// Enlace wa.me a partir de un número cargado a mano.
 export function enlaceWhatsApp(telefono: string | null | undefined, texto: string): string | null {
-  const digitos = (telefono ?? "").replace(/\D/g, "");
+  const digitos = normalizarWhatsApp(telefono);
   if (digitos.length < 8) return null;
   return `https://wa.me/${digitos}?text=${encodeURIComponent(texto)}`;
 }

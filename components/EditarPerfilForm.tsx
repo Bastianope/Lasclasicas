@@ -1,5 +1,6 @@
 "use client";
 
+import { normalizarWhatsApp } from "@/lib/sitio";
 import { useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { useRouter } from "next/navigation";
@@ -33,7 +34,7 @@ export default function EditarPerfilForm({ perfil }: Props) {
 
     const { error } = await supabase
       .from("profiles")
-      .update({ nombre, telefono, ciudad, provincia })
+      .update({ nombre, telefono: normalizarWhatsApp(telefono) || null, ciudad, provincia })
       .eq("id", perfil.id);
 
     setGuardando(false);

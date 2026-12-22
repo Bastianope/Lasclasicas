@@ -1,5 +1,6 @@
 "use client";
 
+import { normalizarWhatsApp } from "@/lib/sitio";
 import { useEffect, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { useRouter } from "next/navigation";
@@ -163,7 +164,7 @@ export default function EditarAnuncioForm({
         ciudad,
         provincia,
         estado,
-        whatsapp: whatsapp.trim() || null,
+        whatsapp: normalizarWhatsApp(whatsapp) || null,
         ...(categorias.length > 0 ? { categoria_id: categoriaId || null } : {}),
       })
       .eq("id", anuncio.id);
@@ -301,7 +302,7 @@ export default function EditarAnuncioForm({
 
         <div>
           <label className="block text-white/50 text-xs mb-1">WhatsApp de contacto para este anuncio</label>
-          <input type="tel" value={whatsapp} onChange={(e) => setWhatsapp(e.target.value)} placeholder="5491112345678"
+          <input type="tel" value={whatsapp} onChange={(e) => setWhatsapp(e.target.value)} placeholder="11 5314-9093"
             className="w-full px-4 py-2.5 rounded-xl bg-black/40 border border-white/10 text-white text-sm outline-none focus:border-[#D4A847]" />
           <p className="text-white/30 text-xs mt-1">
             Si lo dejás vacío se usa el número de tu perfil. Útil para publicar el auto de otra persona.

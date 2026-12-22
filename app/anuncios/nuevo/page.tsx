@@ -4,6 +4,7 @@ import { useEffect, useMemo, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { useRouter } from "next/navigation";
 import SelectProvincia from "@/components/SelectProvincia";
+import { normalizarWhatsApp } from "@/lib/sitio";
 import { useCategoriasManuales } from "@/lib/useCategoriasManuales";
 
 type Marca = { id: string; nombre: string };
@@ -127,7 +128,7 @@ export default function NuevoAnuncioPage() {
         titulo,
         kilometraje: Number(kilometraje) || null,
         condicion,
-        whatsapp: telefono.trim() || null,
+        whatsapp: normalizarWhatsApp(telefono) || null,
         ...(categoriaId ? { categoria_id: categoriaId } : {}),
       })
       .select()
@@ -143,7 +144,7 @@ export default function NuevoAnuncioPage() {
     if (telefono.trim() && !telefonoPerfil) {
       await supabase
         .from("profiles")
-        .update({ telefono: telefono.trim() })
+        .update({ telefono: normalizarWhatsApp(telefono) })
         .eq("id", user.id);
     }
 
@@ -359,13 +360,13 @@ export default function NuevoAnuncioPage() {
           <label className="block text-gray-300 text-sm mb-1">WhatsApp de contacto para este anuncio</label>
           <input
             type="tel"
-            placeholder="Ej: 5491112345678"
+            placeholder="Ej: 11 5314-9093"
             value={telefono}
             onChange={(e) => setTelefono(e.target.value)}
             className="w-full bg-surface border border-gray-700 rounded-lg px-4 py-2 text-white focus:border-accent outline-none"
           />
           <p className="text-gray-500 text-xs mt-1">
-            Formato internacional sin + (ej: 5491112345678). Los interesados te escriben directo a este número.
+            Con código de área, como lo escribís siempre (ej: 11 5314-9093 o 351 15 555-1234). Los interesados te escriben directo a este número.
           </p>
         </div>
 
