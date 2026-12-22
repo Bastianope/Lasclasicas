@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { createClient } from "@/lib/supabase/client";
 import { useRouter } from "next/navigation";
 import SelectProvincia from "@/components/SelectProvincia";
@@ -62,10 +62,21 @@ export default function NuevoAnuncioPage() {
     checkUser();
   }, []);
 
+  // Las fotos se suman a las ya elegidas (se pueden elegir de a una o en tandas)
   const elegirFotos = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const elegidas = Array.from(e.target.files ?? []).slice(0, MAX_FOTOS);
-    setFotos(elegidas);
+    const nuevas = Array.from(e.target.files ?? []);
+    setFotos((prev) => [...prev, ...nuevas].slice(0, MAX_FOTOS));
+    e.target.value = "";
   };
+
+  const quitarFoto = (i: number) =>
+    setFotos((prev) => prev.filter((_, j) => j !== i));
+
+  const hacerPrincipal = (i: number) =>
+    setFotos((prev) => [prev[i], ...prev.filter((_, j) => j !== i)]);
+
+  const previews = useMemo(() => fotos.map((f) => URL.createObjectURL(f)), [fotos]);
+  useEffect(() => () => previews.forEach((u) => URL.revokeObjectURL(u)), [previews]);
 
   useEffect(() => {
     const loadMarcas = async () => {
@@ -370,9 +381,40 @@ export default function NuevoAnuncioPage() {
           />
           <p className="text-gray-500 text-xs mt-1">
             {fotos.length > 0
-              ? `${fotos.length} ${fotos.length === 1 ? "foto elegida" : "fotos elegidas"}. La primera será la principal.`
+              ? `${fotos.length}/${MAX_FOTOS} ${fotos.length === 1 ? "foto elegida" : "fotos elegidas"}. La primera es la principal.`
               : "Los anuncios con varias fotos reciben muchas más consultas."}
           </p>
+          {fotos.length > 0 && (
+            <ul className="grid grid-cols-3 sm:grid-cols-4 gap-2 mt-3">
+              {previews.map((src, i) => (
+                <li key={src} className="relative rounded-lg overflow-hidden border border-gray-700 aspect-[4/3] bg-surface">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={src} alt={`Foto ${i + 1}`} className="w-full h-full object-cover" />
+                  {i === 0 ? (
+                    <span className="absolute top-1 left-1 bg-accent text-background text-[10px] font-semibold px-1.5 py-0.5 rounded">
+                      Principal
+                    </span>
+                  ) : (
+                    <button
+                      type="button"
+                      onClick={() => hacerPrincipal(i)}
+                      className="absolute top-1 left-1 bg-black/70 text-white text-[10px] px-1.5 py-0.5 rounded hover:bg-black"
+                    >
+                      Hacer principal
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => quitarFoto(i)}
+                    aria-label={`Quitar foto ${i + 1}`}
+                    className="absolute top-1 right-1 bg-black/70 text-white w-6 h-6 rounded-full text-sm leading-none hover:bg-red-600"
+                  >
+                    ×
+                  </button>
+                </li>
+              ))}
+            </ul>
+          )}
         </div>
 
         {error && <p className="text-red-400 text-sm">{error}</p>}
