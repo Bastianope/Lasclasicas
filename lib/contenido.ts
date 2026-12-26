@@ -2694,6 +2694,102 @@ export const GUIAS: Articulo[] = [
     modelo: { marca: "Lancia", modelos: ["Delta"] },
   },
   {
+    slug: "volkswagen-kombi",
+    titulo: "Volkswagen Kombi (T1, T2 y T3)",
+    tituloSeo: "Volkswagen Kombi T1, T2 y T3: historia, la Kombi brasileña y guía de compra",
+    kicker: "Guía de modelo · 1950–2013",
+    resumen:
+      "De la T1 de ventanas partidas a la última Kombi brasileña de 2013: la historia del utilitario más famoso del mundo, las versiones que llegaron a la Argentina y qué revisar antes de comprar una.",
+    descripcionSeo:
+      "Volkswagen Kombi (Transporter): T1 «ventana partida», T2 «Bay Window», la Kombi fabricada en Brasil hasta 2013 y la T3. Historia, versiones, óxido y qué revisar antes de comprar.",
+    portada: {
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/2013_Volkswagen_Kombi_Last_Edition_%28T2%29_%2840150463423%29.jpg/1280px-2013_Volkswagen_Kombi_Last_Edition_%28T2%29_%2840150463423%29.jpg",
+      alt: "Volkswagen Kombi Last Edition de 2013, bicolor celeste y blanca",
+      pie: "Kombi Last Edition de 2013, la serie de despedida de la Kombi brasileña.",
+      autor: "Rutger van der Maar",
+      licencia: "CC BY 2.0",
+      licenciaUrl: "https://creativecommons.org/licenses/by/2.0/deed.es",
+      fuenteUrl: "https://commons.wikimedia.org/wiki/File:2013_Volkswagen_Kombi_Last_Edition_(T2)_(40150463423).jpg",
+      ancho: 1280,
+      alto: 903,
+    },
+    cifras: [
+      { valor: "1950", etiqueta: "inicio de la producción en Alemania" },
+      { valor: "≈1,55 millones", etiqueta: "Kombi fabricadas en Brasil (1957–2013)" },
+      { valor: "56 años", etiqueta: "de producción ininterrumpida en Brasil" },
+      { valor: "1.200", etiqueta: "unidades de la Kombi Last Edition" },
+    ],
+    secciones: [
+      {
+        tipo: "texto",
+        titulo: "Un Escarabajo convertido en utilitario",
+        parrafos: [
+          "La idea nació en 1947, cuando el importador holandés Ben Pon dibujó un furgón sobre la mecánica del Escarabajo, inspirado en los vehículos de transporte que usaba la fábrica de Wolfsburg. La producción del Transporter, o Type 2, empezó en 1950: motor bóxer enfriado por aire en la parte trasera, cabina adelantada y una caja que servía para carga, pasajeros, ambulancia o casa rodante.",
+          "En la Argentina, como en Brasil, se la conoce como Kombi. Las generaciones se identifican con una T: la T1, la T2, la T3 y así sucesivamente.",
+        ],
+      },
+      {
+        tipo: "lista",
+        titulo: "Las generaciones",
+        items: [
+          "T1 (1950–1967 en Alemania): el parabrisas partido en dos le dio el apodo de «ventana partida». Motores de 1200 y 1500 cc. La versión Samba, con techo de lona y ventanillas en el techo, es la más cotizada. En Alemania se fabricaron más de 1,5 millones.",
+          "T2 «Bay Window» (1967–1979 en Alemania): parabrisas de una sola pieza, más espacio, más confort y motores de 1600 a 2000 cc. Es la más fácil de usar de las enfriadas por aire.",
+          "T3 (1979–1992 en Alemania): carrocería cuadrada, más grande, con motores enfriados primero por aire y luego por agua. Es la siguiente en subir de precio.",
+          "T4 (desde 1990): motor adelante y tracción delantera; ya es otro concepto de vehículo.",
+        ],
+        imagen: {
+          src: "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/1956_Volkswagen_Type_2_T1_Kombi_%2821273219124%29.jpg/1280px-1956_Volkswagen_Type_2_T1_Kombi_%2821273219124%29.jpg",
+          alt: "Volkswagen Type 2 T1 Kombi de 1956 con parabrisas partido",
+          pie: "Una T1 Kombi de 1956, con el parabrisas partido.",
+          autor: "Sicnag",
+          licencia: "CC BY 2.0",
+          licenciaUrl: "https://creativecommons.org/licenses/by/2.0/deed.es",
+          fuenteUrl: "https://commons.wikimedia.org/wiki/File:1956_Volkswagen_Type_2_T1_Kombi_(21273219124).jpg",
+          ancho: 1280,
+          alto: 853,
+        },
+      },
+      {
+        tipo: "texto",
+        titulo: "La Kombi brasileña, la que conocemos en la Argentina",
+        parrafos: [
+          "La primera Kombi brasileña salió de la planta de São Bernardo do Campo, cerca de São Paulo, el 2 de septiembre de 1957: fue el primer Volkswagen fabricado fuera de Alemania. Mientras en Europa la T2 dejó de fabricarse en 1979, en Brasil siguió hasta diciembre de 2013, con unas 1,55 millones de unidades en total. Desde los años setenta se exportó a muchos países, y la Argentina fue uno de sus principales mercados.",
+          "La Kombi brasileña evolucionó a su manera: durante años mezcló el frente de la T2 con la parte trasera de la T1, y al final pasó a un motor 1.4 enfriado por agua, siempre con caja de cuatro marchas. Para despedirla, Volkswagen hizo la Last Edition de 2013, bicolor celeste y blanca, primero anunciada en 600 unidades y finalmente ampliada a 1.200.",
+        ],
+      },
+      {
+        tipo: "lista",
+        titulo: "Qué revisar antes de comprar",
+        items: [
+          "Óxido, siempre óxido: los últimos 15 centímetros de toda la carrocería, los largueros del chasis y sus soportes delanteros y traseros, los pasarruedas, el piso de la cabina y la zona del parabrisas. Es el punto que decide si una Kombi es una buena compra o un pozo sin fondo.",
+          "Reparaciones mal hechas: masilla, chapas superpuestas y pintura que se agrieta. Llevá un imán y mirá por debajo.",
+          "Motor enfriado por aire: pérdidas de aceite, temperatura, ruido de válvulas y, sobre todo, que no le falten las chapas deflectoras del enfriamiento.",
+          "Caja, frenos y tren delantero: juego en la dirección, bujes y crucetas.",
+          "Originalidad: en las T1, sobre todo las Samba, abundan las réplicas y las conversiones. Verificá el número de chasis y la documentación.",
+          "Instalación eléctrica: es simple, pero los cables viejos y las modificaciones caseras causan fallas.",
+        ],
+      },
+      {
+        tipo: "texto",
+        titulo: "¿Cuál elegir?",
+        parrafos: [
+          "La T1, y sobre todo la Samba, es la más buscada y la más cara. Una T2 alemana es más cómoda y práctica para usar. La Kombi brasileña es la más fácil de encontrar en la Argentina, con repuestos accesibles; las últimas con motor 1.4 a agua son las más fáciles de usar todos los días, y las Last Edition ya nacieron como pieza de colección.",
+        ],
+      },
+    ],
+    fuentes: [
+      { titulo: "Band — Kombi Last Edition, la serie que marcó el fin de una era", url: "https://www.band.com.br/bandmotor/kombi-last-edition-a-serie-especial-que-marcou-o-fim-de-uma-era" },
+      { titulo: "Gazeta SP — Volkswagen Kombi en Brasil: historia y fin", url: "https://www.gazetasp.com.br/automotor/volkswagen-kombi-no-brasil-historia-evolucao-e-fim-de-uma-lenda-automotiva/" },
+      { titulo: "Autoo — 60 años de la Kombi en Brasil", url: "https://www.autoo.com.br/2-de-setembro-de-2017-a-kombi-celebra-60-anos-no-brasil/" },
+      { titulo: "Motor1 — VW Kombi: hace 10 años salió la última T2", url: "https://de.motor1.com/features/701682/vw-kombi-letzter-t2-2013/" },
+      { titulo: "Honest John Classics — Volkswagen T1 buying guide", url: "https://classics.honestjohn.co.uk/reviews/volkswagen/type-2-kombicamper-split-screen/" },
+      { titulo: "Classics World — Volkswagen Camper T1 y T2 buyer's guide", url: "https://classicsworld.co.uk/guides/volkswagen-camper-t1-t2-buyers-guide" },
+      { titulo: "Just Kampers — VW Bay Window buyer's guide", url: "https://www.justkampers.com/buyers-guides/vw-bay-window-buyers-guide" },
+      { titulo: "Heritage Parts Centre — VW Type 2 Bay buying guide", url: "https://www.heritagepartscentre.com/uk/blog/vw-type-2-bay-buying-guide.html" },
+    ],
+    modelo: { marca: "Volkswagen", modelos: ["Kombi T1", "Kombi T2", "Kombi T3", "Kombi pickup / doble cabina"] },
+  },
+  {
     slug: "seguros-para-clasicos",
     titulo: "Cómo asegurar un auto clásico",
     kicker: "Guía práctica",
