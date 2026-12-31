@@ -2922,6 +2922,115 @@ export const GUIAS: Articulo[] = [
       },
     ],
   },
+  {
+    slug: "calendario-rallies-encuentros-clasicos-2027",
+    titulo: "Calendario 2027 de rallies y encuentros de autos clásicos en Argentina",
+    tituloSeo: "Calendario 2027 de rallies y encuentros de autos clásicos en Argentina",
+    kicker: "Guía práctica · Agenda 2027",
+    resumen:
+      "Los grandes rallies de regularidad y las exposiciones de clásicos del país, provincia por provincia, con la época del año en que se hacen y lo que se sabe de la edición 2027.",
+    descripcionSeo:
+      "Rally de las Bodegas, Recoleta-Tigre, Gran Premio Argentino Histórico, Autoclásica, 1000 Millas Sport: cuándo y dónde se hacen los grandes eventos de clásicos en 2027.",
+    portada: {
+      src: "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ea/AutoCl%C3%A1sica_2026_-_17.jpg/1280px-AutoCl%C3%A1sica_2026_-_17.jpg",
+      alt: "Autos clásicos expuestos en AutoClásica 2026",
+      pie: "AutoClásica 2026, en el Hipódromo de San Isidro.",
+      autor: "Just a Man",
+      licencia: "CC BY 4.0",
+      licenciaUrl: "https://creativecommons.org/licenses/by/4.0/deed.es",
+      fuenteUrl: "https://commons.wikimedia.org/wiki/File:AutoCl%C3%A1sica_2026_-_17.jpg",
+      ancho: 1280,
+      alto: 960,
+    },
+    cifras: [
+      { valor: "3", etiqueta: "rallies de la Triple Corona" },
+      { valor: "+1.100", etiqueta: "vehículos en Autoclásica 2026" },
+      { valor: "4", etiqueta: "provincias en el GP Histórico 2026" },
+    ],
+    secciones: [
+      {
+        tipo: "texto",
+        titulo: "Cómo leer este calendario",
+        parrafos: [
+          "Ninguno de los grandes eventos anunció todavía sus fechas 2027. Indicamos la época en que se hicieron las últimas ediciones, que suele repetirse de un año al otro, y actualizamos cada ficha apenas el organizador confirma la fecha.",
+          "Los encuentros con fecha ya confirmada (exposiciones de clubes, juntadas mensuales, encuentros de pueblo) están en la agenda de eventos de Lasclasicas, provincia por provincia.",
+        ],
+      },
+      {
+        tipo: "fichas",
+        titulo: "Verano y otoño",
+        fichas: [
+          {
+            nombre: "Rally de las Bodegas",
+            zona: "Mendoza · mediados de marzo · fecha 2027 a confirmar",
+            texto:
+              "Tres días de regularidad por los caminos del vino, con largada y llegada en el Park Hyatt de Mendoza. Unos 80 autos sport fabricados hasta 1981; forma parte del calendario de la Vendimia y de la Triple Corona. Última edición: 12 al 14 de marzo de 2026.",
+          },
+          {
+            nombre: "Gran Premio Recoleta-Tigre",
+            zona: "Buenos Aires · mediados de mayo · fecha 2027 a confirmar",
+            texto:
+              "Recreación de la primera carrera en ruta abierta de Sudamérica (1906), con autos y motos de 1906 a 1936, entre Plaza Francia, San Isidro y el Museo de Arte de Tigre. Organiza el Club de Automóviles Clásicos con el ACA. La edición 2026, la de los 120 años, se corrió a mediados de mayo.",
+          },
+        ],
+      },
+      {
+        tipo: "fichas",
+        titulo: "Invierno y primavera",
+        fichas: [
+          {
+            nombre: "Gran Premio Argentino Histórico (ACA)",
+            zona: "Varias provincias · septiembre · fecha 2027 a confirmar",
+            texto:
+              "La prueba de regularidad más importante del país: una caravana de clásicos que recorre varias provincias durante casi una semana, con largada frente a la sede del ACA en Palermo. En 2026 (XXIII edición) unió Buenos Aires, Córdoba, Catamarca y San Juan, con largada el 18 de septiembre; en 2025 fue rumbo a Iguazú.",
+          },
+          {
+            nombre: "Autoclásica",
+            zona: "San Isidro, Buenos Aires · octubre · fecha 2027 a confirmar",
+            texto:
+              "La mayor exposición de autos y motos de colección de Sudamérica, en los jardines del Hipódromo de San Isidro. En 2026 se hizo del 9 al 12 de octubre, de 10 a 18 h, con más de 1.100 vehículos, autojumble y clubes de marca de todo el país.",
+          },
+          {
+            nombre: "1000 Millas Sport",
+            zona: "Bariloche, Río Negro · fines de noviembre · fecha 2027 a confirmar",
+            texto:
+              "Rally de regularidad para autos sport por los caminos de la Patagonia andina, última fecha de la Triple Corona. La edición 2026 se corrió del 25 al 29 de noviembre.",
+          },
+        ],
+      },
+      {
+        tipo: "fichas",
+        titulo: "Rallies y campeonatos provinciales",
+        fichas: [
+          {
+            nombre: "Rally de la Montaña",
+            zona: "Córdoba y San Luis · fecha 2027 a confirmar",
+            texto:
+              "Organizado por el Club Córdoba Clásicos & Sport, recorre las sierras en tres etapas y pasa por los autódromos de Potrero de los Funes, Oscar Cabalén y Berta. Es la segunda pata de la Triple Corona.",
+          },
+          {
+            nombre: "Rallies de regularidad de Santa Fe",
+            zona: "Provincia de Santa Fe · todo el año",
+            texto:
+              "Los clubes santafesinos de clásicos arman una agenda propia de rallies de regularidad de un día y encuentros en distintas localidades, como el de Pilar (departamento Las Colonias).",
+          },
+        ],
+        nota: "¿Organizás un encuentro o un rally? Publicalo gratis en la agenda de Lasclasicas para que aparezca en este calendario.",
+      },
+    ],
+    aviso:
+      "Fechas 2027 sin confirmar: indicamos la época de las últimas ediciones. Verificá siempre con el organizador antes de viajar.",
+    fuentes: [
+      { titulo: "FIVA — Rally de las Bodegas 2026", url: "https://www.fiva.org/en/event/1051" },
+      { titulo: "Gobierno de Mendoza — Rally de las Bodegas", url: "https://www.mendoza.gov.ar/prensa/vuelven-a-mendoza-los-mejores-autos-clasicos/" },
+      { titulo: "ACA — Gran Premio Recoleta-Tigre 2026 (comunicado del 18 de mayo de 2026)", url: "https://www.aca.org.ar/prensa/ACA-6-180526.pdf" },
+      { titulo: "ACA — Presentación del XXIII Gran Premio Argentino Histórico", url: "https://www.aca.org.ar/prensa/ACA-13-010726.pdf" },
+      { titulo: "El Ancasti — Arranca el 23° GP Argentino Histórico", url: "https://www.elancasti.com.ar/edicion-impresa/desde-el-aca-arranca-el-23-gp-argentino-historico-n621873" },
+      { titulo: "16 Válvulas — Autoclásica 2026", url: "https://www.16valvulas.com.ar/?p=249431" },
+      { titulo: "InfoNegocios — Rally de la Montaña", url: "https://infonegocios.info/default/el-rally-de-la-montana-recorre-caminos-de-san-luis-y-cordoba-larga-el-jueves-desde-potrero-de-los-funes" },
+      { titulo: "El Litoral — Rally de Regularidad de Pilar", url: "https://www.ellitoral.com/regionales/rally-autosclasicos-pilar-santafesino_0_hJo9b4AbgA.amp.html" },
+    ],
+  },
 ];
 
 export const LUGARES: Articulo[] = [
